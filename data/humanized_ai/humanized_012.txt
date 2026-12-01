@@ -1,0 +1,5 @@
+Cybersecurity is concerned with protecting computer systems from unauthorized access and cyber threats. Cybersecurity encompasses techniques such as encryption, authentication, and surveillance. Cybersecurity ensures the confidentiality and integrity of data.
+
+Threats are constantly changing. This calls for dynamic security approaches. Companies put in place policies and mechanisms to counter threats.
+
+Cybersecurity awareness is vital for ensuring the reliability of the digital trust infrastructure.

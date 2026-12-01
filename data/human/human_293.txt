@@ -1,0 +1,1 @@
+Clears out temporary files , clears caches , mainly small , unimportant things here and there get deleted .

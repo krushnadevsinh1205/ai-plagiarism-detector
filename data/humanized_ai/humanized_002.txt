@@ -1,0 +1,5 @@
+The Internet was developed as a communication network aimed at facilitating the exchange of information between connected communications systems. Initially used by researchers and the military, the Internet was created to rely on standardized communication protocols for its reliability and scalability. However, with advancements in network communication technologies, the Internet was no longer confined to academic communities.
+
+Introduction of World Wide Web: The World Wide Web, in particular, used its graphical user interface to ease access to information. Web browsers and search engines revolutionized the use of the Internet as an essential tool in communication, education, and commerce. Eventually, other developments in terms of connectivity widened its reach.
+
+Today, the Internet offers many services, such as social networking, cloud computing, and online transactions. It is the key player in economic development and international interaction. Continuing innovation ensures that the Internet remains an essential infrastructure that supports the development of the current digital society.

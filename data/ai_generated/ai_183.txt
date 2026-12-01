@@ -1,0 +1,6 @@
+Browsers make money in a few different ways: 
+1. Advertising: Some browsers, like Google Chrome, show ads to users as they browse the web. These ads are usually related to the sites and content that the user is interested in, and the browser company makes money when users click on these ads. 
+2. Licensing: Some companies pay to use a browser as the default option on their devices, such as phones or laptops. The browser company makes money from these licensing agreements. 
+3. In-app purchases: Some browsers offer extra features or tools that users can purchase within the app. For example, users might be able to purchase a "pro" version of a browser that has more features than the free version. 
+4. Data collection: Some browsers collect data about the sites and content that users visit and sell this data to advertisers or other companies. This can help the browser company make money. 
+Overall, the main way that browsers make money is by showing ads to users and collecting data about their browsing habits. This allows the browser company to target ads to users and make money when users click on these ads.

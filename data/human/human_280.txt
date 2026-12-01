@@ -1,0 +1,1 @@
+Getting electronics wet causes a short circuit . Basically , circuits are set up so that electricity can only flow in certain , predictable paths . Water creates bridges that are n't supposed to be there , letting the electricity flow in ways it 's not supposed to , and that can cause damage .

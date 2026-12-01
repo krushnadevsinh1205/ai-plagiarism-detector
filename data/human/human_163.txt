@@ -1,0 +1,1 @@
+Remember that the executing program is in memory , so it can delete any copy off the disk or whatever it loaded from , then reboot the system , which clears the memory .

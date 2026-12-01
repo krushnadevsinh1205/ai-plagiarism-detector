@@ -1,0 +1,5 @@
+The Internet evolved as a communication network designed to enable efficient information exchange between connected systems. Initially developed for research and military purposes, it relied on standardized protocols to ensure reliability and scalability. As networking technologies improved, the Internet expanded beyond academic institutions to commercial and public use.
+
+The introduction of the World Wide Web provided a graphical interface that simplified access to information. Web browsers and search engines transformed the Internet into a widely used platform for communication, education, and business. Over time, increased bandwidth and mobile connectivity further expanded its reach.
+
+Today, the Internet supports a wide range of services including social networking, cloud computing, and online transactions. It plays a central role in economic growth and global interaction. Continuous innovation ensures that the Internet remains a critical infrastructure supporting modern digital societies.

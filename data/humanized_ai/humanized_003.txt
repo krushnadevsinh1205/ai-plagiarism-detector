@@ -1,0 +1,5 @@
+Artificial Intelligence is a branch of computer science that is generally concerned with the development of intelligent machines that can execute intelligent tasks such as reasoning, learning, and decision-making. Artificial Intelligence systems work on the basis of processing data patterns and producing outputs that can be regarded as intelligent outputs.
+
+Machine learning is used to create AI systems that can improve performance over time, providing the system with the capability to learn from its experience. Neural networks and statistics models can be used to find trends among data sets. Natural language processing is used in AI to process computer vision.
+
+There are various applications of AI technology, such as healthcare diagnosis, financial analysis, and automatic systems. Despite the benefits, there are challenges concerning the use and accountability of AI technology. Basic knowledge of artificial intelligence is crucial in comprehending its impact on contemporary technology development.

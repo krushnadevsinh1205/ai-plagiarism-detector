@@ -1,0 +1,1 @@
+There s a small battery on the motherboard that keeps power going to it in order to save user specified settings , such as time and date and also some configurations the user might have done .

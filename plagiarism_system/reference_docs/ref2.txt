@@ -1,0 +1,2 @@
+Plagiarism detection systems compare documents to find similarities.
+They help ensure originality in academic and professional writing.
